@@ -418,7 +418,7 @@ public class StandServiceImpl implements StandService {
         if (stand.getEvento() != null) {
             dto.setIdEvento(stand.getEvento().getIdEvento());
             dto.setNombreEvento(stand.getEvento().getNombre());
-            dto.setEstadoEvento(stand.getEvento().getEstado());
+            dto.setEstadoEvento(eventoService.estadoActual(stand.getEvento()));
         }
         if (stand.getUsuario() != null) {
             dto.setIdUsuario(stand.getUsuario().getIdUsuario());

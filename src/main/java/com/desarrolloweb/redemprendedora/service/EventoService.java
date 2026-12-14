@@ -338,6 +338,10 @@ public class EventoService {
         }
         return resultado.toString();
     }
+    // Estado que se le muestra a la usuaria: el guardado, salvo que la feria ya haya terminado
+    public String estadoActual(Evento evento) {
+        return estadoActual(evento, LocalDate.now(ZONA_ARGENTINA));
+    }
 
     // true si la fecha de fin ya pasó ( y no está cancelada). Lo usa StandService para no dejar reservar
     public boolean estaFinalizado(Evento evento) {
